@@ -1,7 +1,5 @@
 #include "parser.h"
 
-#include <arpa/inet.h>
-
 void parseResponse(char* buffer,int len,char* ip) {
     DnsHeader* header = (DnsHeader*)buffer;
     char* ptr = buffer+sizeof(DnsHeader);

@@ -1,8 +1,4 @@
 #include "socket.h"
-#include <sys/socket.h>   // socket, sendto, recvfrom
-#include <arpa/inet.h>    // htons, inet_pton
-#include <netinet/in.h>   // sockaddr_in
-#include <unistd.h>       // close
 
 int createSocket() {
 
